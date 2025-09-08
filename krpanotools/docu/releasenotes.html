@@ -1,0 +1,2251 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+	<meta name="format-detection" content="telephone=no" />
+	<link rel="stylesheet" type="text/css" href="design.css"/>
+	<title>krpano Documentation</title>
+	<script>
+		function toggle_mobile_nav(){var t=document,n=t.getElementById("krpano_contentnav"),m=t.getElementById("krpano_mobile_menu_bg");t=n.state!=2;n.state=t?2:1;n.style.height=t?"auto":"24px";m.style.display=t?"block":"none";t=t?"add":"remove";n.classList[t]("krpano_contentnav_opened");t+="EventListener";n[t]("click",toggle_mobile_nav,false);m[t]("mousedown",toggle_mobile_nav,false);}
+	</script>
+</head>
+<body>
+	<div id="krpano_root">
+		<div id="krpano_headerwrapper">
+			<div id="krpano_header">
+				<div id="krpano_mainmenu">
+					krpano 1.22.4 <span class="smallcomment">(build 2025-03-06)</span>
+				</div>
+			</div>
+			<div id="krpano_imagebar"></div>
+			
+			<div id="krpano_logo_container">
+				<a id="krpano_logo" href="https://krpano.com"><span>krpano.com</span></a>
+			</div>
+			
+			<div id="krpano_imagebar_links">
+				Documentation
+			</div>
+		</div>
+		
+		<div id="krpano_contentwrapper">
+			<div id="krpano_mobile_menuicon" onclick="toggle_mobile_nav();"><span class="burgermenu"></span></div>
+			<div id="krpano_mobile_menu_bg"></div>
+			<div id="krpano_content">
+				<div id="krpano_contentnav">
+					
+					<h2 class="sidemenu_title" onclick="toggle_section('doc_section');">Documentation</h2>
+					<ul class="sidemenu_section " id="doc_section">
+						<li><a href="embedpano.html#top">Embedding</a></li>
+						<li><a href="xml.html#top">XML Reference</a>
+							<ul>
+								<li class="lisd"><a href="textfield.html#top">Textfield</a></li>
+								<li class="lisd"><a href="plugins/scrollarea.html#top">ScrollArea</a></li>
+							</ul>
+						</li>
+						<li><a href="actions.html#top">Actions / Scripting</a></li>
+						<li><a href="js_api.html#top">Javascript Interface</a></li>
+						<li><a href="localusage.html#top">Local / Offline Usage</a></li>
+						<li><a href="../license.html#top">License Agreement</a></li>
+						<li><a href="releasenotes.html#top">Release Notes</a></li>
+					</ul>
+					
+					<h2 class="sidemenu_title" onclick="toggle_section('plugins_section');">Plugins</h2>
+					<ul class="sidemenu_section hidden" id="plugins_section">
+						<li><a href="plugins/bingmaps.html#top">Bing Maps</a></li>
+						<li><a href="plugins/googlemaps.html#top">Google Maps</a></li>
+						<li><a href="plugins/gyro2.html#top">Gyro2</a></li>
+						<li><a href="plugins/krpanomaps.html#top">krpano Maps</a></li>
+						<li><a href="plugins/postprocessing.html#top">Postprocessing</a></li>
+						<li><a href="plugins/radar.html#top">Radar</a></li>
+						<li><a href="plugins/snow.html#top">Snow / Rain</a></li>
+						<li><a href="plugins/soundinterface.html#top">Soundinterface</a></li>
+						<li><a href="plugins/threejs.html#top">ThreeJS</a></li>
+						<li><a href="plugins/videoplayer.html#top">Videoplayer</a></li>
+						<li><a href="plugins/webvr.html#top">WebVR</a></li>
+					</ul>
+					
+					<h2 class="sidemenu_title" onclick="toggle_section('xmlext_section');">XML Extensions</h2>
+					<ul class="sidemenu_section hidden" id="xmlext_section">
+						<li><a href="plugins/combobox.html#top">combobox.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#contextmenu">contextmenu.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#copy_to_clipboard">copy_to_clipboard.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#depthmap_measure3d">depthmap_measure3d.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#depthmap_navigation">depthmap_navigation.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#fps">fps.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#ios_iframe_fullscreen">ios_iframe_fullscreen.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#iphone_fullscreen_swipe">iphone_fullscreen_swipe.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#minimap_zoomrect">minimap_zoomrect.xml</a></li>
+						<li><a href="plugins/showtext.html#top">showtext.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#webvr">webvr.xml</a></li>
+						<li><a href="plugins/xml_extensions.html#webvr_autozoom">webvr_autozoom.xml</a></li>
+					</ul>
+					
+					<h2 class="sidemenu_title" onclick="toggle_section('tools_section');">Tools</h2>
+					<ul class="sidemenu_section hidden" id="tools_section">
+						<li><a href="tools/krpanotools.html#makepano">Makepano</a><br>
+							<ul><li><a href="tools/config.html#top">Config File Reference</a></li></ul>
+						</li>
+						<li><a href="tools/krpanotools.html#maketiles">Maketiles</a></li>
+						<li><a href="tools/krpanotools.html#makepreview">Makepreview</a></li>
+						<li><a href="tools/krpanotools.html#spheretocube">SphereToCube</a></li>
+						<li><a href="tools/krpanotools.html#cubetosphere">CubeToSphere</a></li>
+						<li><a href="tools/krpanotools.html#protect">Protect Tool</a></li>
+						<li><a href="tools/krpanotools.html#encrypt">Encrypt Tool</a></li>
+						<li><a href="tools/krpanotools.html#register">Registration Tool</a></li>
+						<li><a href="tools/testingserver.html#top">krpano Testing Server</a></li>
+					</ul>
+					
+					<h2 class="sidemenu_title" onclick="toggle_section('examples_section');">Examples</h2>
+					<ul class="sidemenu_section hidden" id="examples_section">
+						<li><a href="examples.html#top">Show All</a></li>
+						<li><a href="examples.html?vtour#top">Virtual Tours</a></li>
+						<li><a href="examples.html?3d#top">3D Examples</a></li>
+						<li><a href="examples.html?depthmap#top">Depthmap</a></li>
+						<li><a href="examples.html?threejs#top">ThreeJS</a></li>
+						<li><a href="examples.html?multires#top">Multiresolution</a></li>
+						<li><a href="examples.html?layers#top">Layers</a></li>
+						<li><a href="examples.html?plugins#top">Plugins</a></li>
+						<li><a href="examples.html?hotspots#top">Hotspots</a></li>
+						<li><a href="examples.html?maps#top">Maps</a></li>
+						<li><a href="examples.html?video#top">Video</a></li>
+						<li><a href="examples.html?webvr#top">WebVR</a></li>
+						<li><a href="examples.html?js#top">Javascript</a></li>
+					</ul>
+				</div>
+				<a name="top" class="toplink">&nbsp;</a>
+				<div id="krpano_contenttext">
+
+					<noscript>
+						<table style="width:100%; height:400px; position:fixed; left:95px; top:220px;"><tr valign="middle"><td><center><h1>
+							<span style="color:#FFFFFF; background:#FF0000; padding:15px;">
+								Javascript must be activated for this page!
+							</span>
+						</h1></center></td></tr></table>
+					</noscript>
+					
+					<script>
+						function toggle_section(id)
+						{
+							var element = document.getElementById(id);
+							if (element)
+							{
+								element.classList.toggle("hidden")
+							}
+						}
+					</script>
+
+					
+
+<h1>Release Notes
+	
+</h1>
+
+<h2><a href="#krpano122_4" name="krpano122_4" class="selflink">krpano 1.22.4</a> <span class="smallcomment">(2025-03-06)</span></h2>
+<ul>
+	<li><span class="rn_notes">Security:</span> Improved embedpano() <a href="embedpano.html#passQueryParameters">passQueryParameters</a> handling:
+		<ul style="margin-left:4px;">
+			<li>The support for <span class="pre">passQueryParameters:true</span> to allow all kind of parameters has been removed!
+				Now only a specific list of parameters is possible.
+			</li>
+			<li>Parameters that could contain executable code are generally not allowed, even if they are included in the list of allowed parameters.
+			</li>
+			<li>Data-URLs and external URLs are generally not allowed as parameter values.
+			</li>
+			<li>The number and length of the parameters is limited.
+			</li>
+			<li>URLs for the <a href="embedpano.html#xml">xml</a> parameter (if allowed) are limited
+				to be within the current folder structure.
+			</li>
+		</ul>
+	</li>
+	<li><span class="rn_new">New:</span>
+		<a href="tools/testingserver.html#cmdargs">krpano Testing Server</a> -
+		new <span class="pre">-coisolated</span> command line setting to enable the 
+		<a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/crossOriginIsolated" target="_blank">crossOriginIsolated</a> state.
+	</li>
+	<li><span class="rn_new">New:</span>
+		<a href="tools/krpanotools.html#makepano">Makepano Tool</a> - make the scene names in the xml lower-case by default.
+		Therefore a new <a href="tools/config.html#xmltemplate" class="pre selflink2">[BASENAME_LOW]</a> xml template placeholder was added
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20314-krpano-tools-1-22-x-make-vtour-problem/&postID=95110#post95110">report</a>).
+	</li>
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#depthmap_navigation">depthmap_navigation.xml</a> - use additionally also the E-key for moving down.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		There was a texture caching issue were parts of old images were temporarily visible
+		when blending between Depthmapped-3D-Models with cubical images
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20309-sluggish-loading-of-tiles-shadow-artifacts/&postID=95075#post95075">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		If a layer or hotspot was removed during a pano/scene change, then the layer/hotspot object was no longer available in the 
+		<a href="xml.html#layer.ondestroy">ondestroy</a> event
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20340-ondestroy-events-caller-is-not-detected/&postID=95270#post95272">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		<a href="plugins/krpanomaps.html#top">krpano Maps</a> and all maps-examples - update the basemap.at urls
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20342-krpanomaps-swisstopo-as-tile-provider/&postID=95278#post95278">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="xml.html#layer.getxml">getxml()</a> function was wrongly always including the <a href="xml.html#layer.capturewheel">capturewheel</a> setting,
+		even if it had the default value.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		<a href="plugins/threejs.html#top">ThreeJS Plugin</a> - add support for the <a href="xml.html#view.rx">view.rx / ry</a> settings.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		When the <a href="plugins/threejs.html#top">ThreeJS Plugin</a> was included, then the hotspot setting <a href="xml.html#hotspot.twosided">twosided=false</a> wasn't working.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="plugins/threejs.html#shadowfloor">Shadow Floor</a> from the <a href="plugins/threejs.html#top">ThreeJS Plugin</a> 
+		was writing to the depthbuffer and so causing that krpano hotspots would be hidden if behind it.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Certain <a href="xml.html#hotspot.bgroundedge">bgroundedge</a> values were not working
+		in the Safari browser for WebGL hotspots (a Safari bug).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The hotspot raycast hit-testing wasn't working when using <a href="xml.html#view.oz">viewing offsets</a> (e.g. when using dollhouse views).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		If loading a .obj 3D-Model as depthmap that doesn't contain textures and also not using a pano-image as texture,
+		then the loading never finishes and the viewer seems to be hanging.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Some HTML layers (content depended) with autosize enabled, didn't show up when inside other layers
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20414-layer-of-type-html-is-not-display-when-have-parent/&postID=95650#post95650">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		vtourskin.xml - deep-linking didn't work when skin_setting.webvr was disabled
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20344-deeplinking-function-not-working/&postID=95656#post95656">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The layers/hotspots capture=false setting didn't work when using the <a href="xml.html#control.mode">follow</a> control mode
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20418-capture-and-control-mode-follow/#post95660">report</a>).
+	</li>
+</ul>
+
+<br>
+
+<h2><a href="#krpano122_3" name="krpano122_3" class="selflink">krpano 1.22.3</a> <span class="smallcomment">(2024-12-20)</span></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.scalemode">scalemode="sizescale"</a> - a new optional layer scale mode,
+		if used then additionally also the <a href="#layer.width">width/height</a> changes of images are used
+		as scale-factor for children layers.
+	</li>
+	<li><span class="rn_new">New:</span>
+	</li>
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/krpanomaps.html#top">krpano Maps</a> - 
+		the <a href="plugins/krpanomaps.html#pantospot">pantospot()</a> action has now an optional zoomlevel parameter.
+	</li>
+	<li><span class="rn_mod">Change:</span>
+		To improve compatibility with older krpano or Panotour Pro examples, the default setting 
+		of <a href="xml.html#layer.scalemode">scalemode</a> (for old xml files) is changed from "resize" to "sizescale".
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Improved Panotour Pro compatibility, if in the <a href="actions.html#showlog">showlog()</a> action 
+		the first parameter is an empty string, then this is evaluated as true, which means the log will be opened.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		For improved compatibility with older examples, support for the 'alturl' (alternative url for html5) setting was added again.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		A layer with capture=false was wrongly triggering a global doubleclick event on a single-click,
+		and the onsingleclick/ondoubleclicks events on the layer were not working
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20228-trigger-ondoubleclick-event/&postID=94783#post94783">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		It's now possible to optionally disable the mouse-wheel capturing in <a href="xml.html#layer.type.html">html</a>, 
+		<a href="xml.html#layer.type.iframe">iframe</a> and 
+		<a href="xml.html#layer.type.krpano">krpano</a> elements.
+		Therefore the <a href="xml.html#layer.capturewheel">capturewheel</a> setting is true by default now for these elements.
+		But if set to false, the elements will pass-through the mouse-wheel events.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Support <a href="xml.html#layer.scalemode">scalemode="scale"</a> now also for <a href="xml.html#layer.type.html">html</a>, 
+		<a href="xml.html#layer.type.iframe">iframe</a> and 
+		<a href="xml.html#layer.type.krpano">krpano</a> elements
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/19980-different-iframe-hotspot-behavior-in-versions-1-20-11-and-1-21-2/&postID=93568#post93568">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Hotspots with type <a href="xml.html#layer.type.html">html</a>, 
+		<a href="xml.html#layer.type.iframe">iframe</a> or 
+		<a href="xml.html#layer.type.krpano">krpano</a> were missing after returning from VR mode.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="embedpano.html#sameorigin">sameorigin</a> setting wrongly affected also layer/hotspot images
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20236-if-the-value-of-thumburl-is-a-webpage-link-image-it-cannot-be-parsed/&postID=94814#post94814">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Improved error reporting for layer/hotspot loading errors. If known, the reason for the loading error is also given.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		<a href="plugins/webvr.html#top">WebVR</a> - On Android devices, the new
+		<a href="https://developer.mozilla.org/en-US/docs/Web/API/NavigatorUAData/getHighEntropyValues" target="_blank">userAgentData</a>
+		Browser API will be used to get the real device-name. That name is necessary to look for the correct physical screen-size in the VR-device-databases.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The setting <a href="xml.html#layer.bgbordermode">bgbordermode="inside"</a> didn't work on hotspots
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20224-bgbordermode/&postID=94768#post94768">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The textfield <a href="textfield.html#textalign">textalign</a> was wrong when using <a href="xml.html#layer.bgbordermode">bgbordermode="inside"</a>.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Several layout bugs with flowchildren and missing updates were fixed
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20240-problem-displaying-layers-in-flowchildren-mode-when-scrolling-is-enabled/">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		When a layer was added to another layer (using the parent setting) and that layer was not ready/created yet, that layer could be missing (not displayed)
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Layout performance improvements when using changing textfields and flowing layers.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The text alignment could be wrong when using <a href="textfield.html#ellipsis">ellipsis</a>.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		A wait(load) call in the first pano load could wrongly cause an infinity waiting.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The right mouse button tracking was not working correctly on Mac
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20271-drag3d-mouse-right-button/&postID=94909#post94909">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Use a time-and-random-based unique hotspot name in the krpano Tools VTour Editor when creating new hotspots to avoid potential naming conflicts
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20245-old-issue-krpano-tools-add-hotspot/">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		In some cases html-links inside disabled (enabled=false) textfields were still clickable.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		krpanomaps.xml and maps2 example - use the shortest 360 wraparound path to the target when panning on the map.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		showtext.xml - the text position was wrong when using a custom area or display.safearea.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Add the missing documentation for the 
+		<a href="js_api.html#utils.wildcmp">wildcmp()</a>,
+		<a href="js_api.html#utils.spliturl">spliturl()</a> and
+		<a href="js_api.html#utils.buildurl">buildurl()</a> Javascript helper functions.
+	</li>
+</ul>
+
+<br>
+
+<h2><a href="#krpano122_2" name="krpano122_2" class="selflink">krpano 1.22.2</a> <span class="smallcomment">(2024-11-20)</span></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		The textfield <a href="textfield.html#template">template</a> supports now also linking to events 
+		(and using an expression for the resulting content)
+	</li>
+	<li><span class="rn_new">New:</span>
+		The ThreeJS <a href="plugins/threejs.html#sunlight">Sun Light</a> supports now an optional custom center position for the shadowmap
+		(<a href="plugins/threejs.html#light.atview">atview=false</a>).
+		Additionally there is new <a href="plugins/threejs.html#light.shadowmaphelper">shadowmaphelper</a> setting to visualize also the position and range of the shadowmap.
+		And the Sun Light <a href="plugins/threejs.html#light.helper">helper</a> is now dragable.
+	</li>
+	<li><span class="rn_new">New:</span>
+		Updated <a href="examples.html#threejs_tesla">ThreeJS: Tesla Example</a> - 
+		VR support, changeable pano-environments, editable materials (adjustable car colors, interior, rims).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Static defined linking to attributes of the same element was not working
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20217-link-and-relink/&postID=94720#post94720">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Adding a value to an existing krpano array-item, that has the the index 0, wrongly created an new auto-named array-item
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20215-different-behavior-with-combobox-xml-1-21-vs-1-22-1-22-1/&postID=94717#post94717">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		<a href="xml.html#image.cubemapmode">Cubemap</a> panos with <a href="xml.html#image.objectsize">objectsize=0</a> weren't displayed.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Panos with a 3D-model as depthmap and <a href="xml.html#depthmap.rendermode">rendermode="depthmap"</a> had a wrong origin.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		<a href="actions.html#screenraycast">screen-based raycasts</a> were not working correctly with external renderers (e.g. ThreeJS)
+		when no hotspot had the <a href="xml.html#hotspot.hittest">hittest</a> setting enabled
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20170-krpano-1-22-reactive-apis-threejs-3d-plugin-krpano-maps-improved-javascript-apis/&postID=94751#post94751">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="xml.html#if">&lt;if&gt;</a> xml element didn't work inside non-root-level-elements.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Depthmap <a href="xml.html#depthmap.hittestmode">hittestmode="gpu"</a> was not working.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Using depthmap-hittesting and hotspot-hittesting the same time was not working.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		drag3d.xml - support 3D dragging also when using <a href="xml.html#view.oz">view offsets</a>.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		 Enable the <a href="plugins/webvr.html#postracking">VR position tracking</a> also in the ThreeJS
+		 <a href="examples.html#threejs_envmap">Environment Maps</a>, <a href="examples.html#threejs_tuscany">Tuscany</a> 
+		 and <a href="examples.html#threejs_opensource">Open Source Plugin</a> examples
+		 (<a href="https://krpano.com/forum/wbb/index.php?thread/20170-krpano-1-22-reactive-apis-threejs-3d-plugin-krpano-maps-improved-javascript-apis/&postID=94735#post94735">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Spherical images for the ThreeJS <a href="plugins/threejs.html#envmapurl">environment texture</a>
+		were using the wrong color-space (causing washed-out colors).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		The leveling tool in the krpano Tools app was not working
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20222-krpano-tools-1-22-1-leveling-issue/&postID=94757#post94757">report</a>).
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		&lta href="..."&gt; links inside textfields were not working with touch controls.
+	</li>
+	<li><span class="rn_fix">Fix:</span>
+		Some typos and missing links in the documentation.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_1" name="krpano122_1" class="selflink">krpano 1.22.1</a> <span class="smallcomment">(2024-11-14)</span></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_tesla">ThreeJS: Tesla Example</a>
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		WebGL 3D-polyline hotspots had a wrong position offset.
+		This was only visible at high-zooms, e.g. in flat-panos
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20192-1-22-bug-dynamically-created-polyline-hotspots-are-offset/#post94573">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		The WebGL non-borderzoom 3D-polyline hit-testing was inaccurate at high-zooms.
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Custom encryption keys didn't work if the key ID contained a 'z' character
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20170-krpano-1-22-reactive-apis-threejs-3d-plugin-krpano-maps-improved-javascript-apis/&postID=94502#post94502">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Registering the license code did not work if the code had two '=' characters at the end
+		and a line-break or white-space in between them.
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Editable textfields (with <a href="textfield.html#editenterkey">editenterkey</a>=stop or shiftnewline) didn't lose the input-focus on iOS when the Enter-key was pressed 
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20183-edit-stop-ios/&postID=94468#post94468">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Improved String handling in expressions.
+		String operations in expressions could cause that sub-expressions didn't work as expected
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20188-different-behavior-in-a-conditional-code-execution-if-1-21-vs-1-22/&postID=94540#post94540">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Depending on the actual loading timing, there could be false events (onxmlcomplete, onnewscene)
+		when another pano/scene get loaded while exactly these events are being processed.
+		And this could have several strange/unexpected effects
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20160-inline-video-players-and-littleplanetintro-are-not-working/&postID=94550#post94550">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Layers with <a href="xml.html#layer.safearea">safearea=false</a> and a <a href="xml.html#display.safearea">safearea display</a>,
+		got wrong positions when using <a href="xml.html#layer.changealign">changealign()</a> or 
+		<a href="actions.html#tween">tweening</a> between relative (percent or negative values) and absolute sizes.
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Improve compatibility by calling the <a href="actions.html#lookto">lookto()</a> ondone callback also when the nonblocking setting is not explicitly set to true.
+		Now the lookto is automatically nonblocking when ondone is set and the nonblocking setting not explicitly set to false
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20185-updating-issues-with-1-22/&postID=94493#post94493">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		Improve compatibility - when a layer is defined within another layer, its <a href="xml.html#layer.parent">parent</a> setting will be ignored now
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20170-krpano-1-22-reactive-apis-threejs-3d-plugin-krpano-maps-improved-javascript-apis/&postID=94610#post94610">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		The depthmap.origin position was wrong when depthmap.scale was used
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20170-krpano-1-22-reactive-apis-threejs-3d-plugin-krpano-maps-improved-javascript-apis/&postID=94621#post94621">report</a>).
+	</li>
+	
+</ul>
+<br>
+
+
+<h2><a href="#krpano122" name="krpano122" class="selflink">krpano 1.22</a> <span class="smallcomment">(2024-10-30)</span></h2>
+<ul>
+	<li>New <a href="#krpano122_reactive">Reactive Programming / Reactive Designing APIs</a>.</li>
+	<li>New <a href="#krpano122_translationsystem">Language / Translation</a> system.</li>
+	<li>New <a href="#krpano122_threejs">ThreeJS Plugin for 3D Graphics.</a></li>
+	<li>New <a href="#krpano122_krpanomaps">krpano Maps Plugin</a>.</li>
+	<li>New <a href="#krpano122_tools">Custom Encryption Keys</a>.</li>
+	<li>Improved <a href="#krpano122_javascript">Javascript API</a>, <a href="js_api.html#top">Javascript Documentation</a> and
+		<a href="examples.html?js#js-api-examples">Javascript Examples</a>.
+	</li>
+	<li>Improved <a href="#krpano122_layers">Layers</a> - CSS Filters, CSS Styles.</li>
+	<li>Improved <a href="#krpano122_textfield">Textfield</a> with Template Texts.</li>
+	<li>Improved <a href="#krpano122_tween">Tween Animations</a>.</li>
+	<li>Improved <a href="#krpano122_contextmenu">Contextmenu</a> with CSS Styles.</li>
+	<li>Many detail <a href="#krpano122_api">Improvements</a>, Changes and Fixes.</li>
+	<li>Many new <a href="#krpano122_examples">Examples</a> and an updated and improved <a href="xml.html#top">Documentation</a>.</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_embedpano" name="krpano122_embedpano" class="selflink">embedpano()</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="embedpano.html#sameorigin">sameorigin</a> -
+		A new security feature as cross-site-scripting (XSS) protection.
+		When enabled (the new default), text-based files can be only loaded from the same server.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="embedpano.html#iosfullscreen">iosfullscreen</a> -
+		Enable or disable the iOS HTML5 Fullscreen API support.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="embedpano.html#cors">cors</a> -
+		Enable the sending of CORS HTTP headers when loading files from external servers
+		(same as the <a href="xml.html#security.cors">security.cors</a> setting, but to set already on startup).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="embedpano.html#embeddingparameters">Embedding Parameters</a> Object is now
+		available at runtime as <a href="actions.html#embeddingparameters">embeddingparameters</a> variable.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="embedpano.html#removepano">removepano()</a> function can now
+		be called also with the embedding-target HTML element.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The default for the <a href="embedpano.html#xml">xml</a> setting is null instead of "krpano.xml" now.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The onerror callback has been removed.
+		Since there is no Flash support anymore, this was only used for 'local-file-access-errors'. Now these are normal errors.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		Using <a href="embedpano.html#passQueryParameters">passQueryParameters=true</a> is deprecated now
+		due security implications and will show a console warning message.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		When a <a href="embedpano.html#xml">startup xml</a> file is set,
+		then <a href="embedpano.html#onready">onready</a> will be called when all startup xml files are loaded.
+		This avoids conflicts with initial xml load requests.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_browsersupport" name="krpano122_browsersupport" class="selflink">Browser / Device Support</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="embedpano.html#webglsettings">WebGL2</a> will be used by default now (when available).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#device.istouchevent">device.istouchevent</a>
+		for checking if the current user interaction is made by touch or mouse.
+		Can be useful on systems that support mouse and touch usage the same time.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Improved support for device simulators (Chrome/Edge/Firefox developer tools).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Improved input focus/blur detection.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Add an 'id' property in the <a href="actions.html#gesture.touches">gesture.touches</a> Array
+		to enable the tracking of individual touch points.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Workaround for a Chrome touch bug: HTML form elements inside HTML elements that handle touch events (like layers) could not be controlled by touch.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Workaround for a Chrome bug: when releasing the mouse-button over an iframe, then this mouse-button release is not detected (Chrome blocks the related event).
+		In such case krpano will now use the next normal mouse event over the viewer to manually trigger an onup mouse-button release event.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When using the hotspot alphachannel=TB/SBS setting, there is was a (wrong) Javascript error in Chrome 128
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20088-recent-chrome-and-edge-updates-crash-with-hotspot-alpha-channels/" target="_blank">report</a>).
+		Already fixed in newer Chrome versions.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Detect the Apple Vision Safari Browser as iPad/Desktop instead as iPhone.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Release the currently pressed keyboard keys (trigger <a href="xml.html#events.onkeyup">onkeyup</a> events) when losing the input-focus.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Improved Workaround for the Apple GPU 16bit-Depthbuffer bug.
+		When rendering to a 16bit Depthbuffer, some Apple devices have a strange bug that causes the depthbuffer values to be cut off or clamped.
+		The Apple Vision Simulator WebXR rendering internally also seems to use a 16bit Depthbuffer and so also needs this workaround.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Workaround for an iOS 17 window resize bug (<a href="https://krpano.com/forum/wbb/index.php?thread/19808-ios-safari-landscape/&postID=92582#post92582">report</a>).
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_api" name="krpano122_api" class="selflink">krpano API - Actions and XML</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		There are new APIs for <a href="#krpano122_reactive">Reactive Programming</a>.
+		This means that when one variable changes, other variables or elements automatically react and change as well.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		There is now a built-in <a href="#krpano122_translationsystem">Language / Translation</a> system.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Improved <a href="#krpano122_tween">tween()</a> action.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="xml.html#include">&lt;include&gt;</a> element can now also include Javascript and CSS files.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The new <a href="xml.html#layer.getxml">getxml()</a> function generates a full XML String representation
+		of a layer or hotspot element (including their children elements).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		In the XML it is now possible to <a href="xml.html#xmltypedef">directly define</a> Javascript Objects and Arrays:
+		<ul>
+			<li><span class="pre">attribute.object="{num:123, str:'hello'}"</span></li>
+			<li><span class="pre">attribute.array="[1,2,3,4,5]"</span></li>
+		</ul>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#def">def()</a> action can also directly define Javascript Objects and Arrays.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Javascript <a href="xml.html?#action.js">&lt;action&gt;</a> elements now
+		also have an <a href="xml.html?#action.args">args</a> setting to define the arguments as local variables.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#plugin.api">plugin.api</a> -
+		A special new setting for plugins.
+		It gets evaluated during the xml-parsing and defines the name for the plugin object, just like the <a href="xml.html#plugin.name">name</a> setting,
+		but additionally also instantly creates a global variable with the given name that refers to the plugin object.<br>
+		This makes it possible to refer to that plugin using its global variable even before it is fully loaded and ready (e.g. already during the xml-parsing).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="xml.html#layer">&lt;layer&gt;</a> elements are now getting 'flattend' already during the xml-parsing.<br>
+		E.g. an element where its xml-structure would create a path like this: <span class="pre">layer[parent].layer[child1].layer[child2]</span>,
+		now directly becomes <span class="pre">layer[child2]</span>.
+		In previous versions, this transformation was done AFTER the initial xml-parsing.
+		Doing this during the xml-parsing, now allows to address these elements also already during the xml-parsing using
+		<a href="actions.html#calc" class="pre selflink2">"calc:"</a>, <a href="actions.html#get" class="pre selflink2">"get:"</a> or
+		<a href="xml.html#xmllink" class="pre selflink2">"link:"</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#includexml">includexml()</a>,
+		<a href="actions.html#includexmlstring">includexmlstring()</a>,
+		<a href="actions.html#loadpano">loadpano()</a>,
+		<a href="actions.html#loadpanoscene">loadpanoscene()</a> and
+		<a href="actions.html#loadxml">loadxml()</a>
+		actions have now an optional 'loaderror' callback for directly handling an error case.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#includexml">includexml()</a> and
+		<a href="actions.html#includexmlstring">includexmlstring()</a> actions have an additional parameter to optionally
+		disable the <a href="xml.html#action.autorun">autorunning</a> of <a href="xml.html#action">&lt;action&gt;</a> elements with <a href="xml.html#action.autorun">autorun="onstart"</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#loadpano">loadpano()</a>,
+		<a href="actions.html#loadpanoscene">loadpanoscene()</a> and
+		<a href="actions.html#loadxml">loadxml()</a>  action have a new
+		<a href="actions.html#loadpano.flags.NOAUTORUN">NOAUTORUN</a> flag to optionally
+		disable the <a href="xml.html#action.autorun">autorunning</a> of <a href="xml.html#action">&lt;action&gt;</a> elements with <a href="xml.html#action.autorun">autorun="onstart"</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		There is a new <a href="actions.html#loadpano.flags.ONLYSCENES">ONLYSCENES</a> flag to
+		load only the <a href="xml.html#scene">&lt;scene&gt;</a> elements and skip/ignore all others.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#view.pixelzoom">view.pixelzoom</a> -
+		Get or set an image-size-based zoom.
+		E.g. A value of 1.0 means a 100% zoom of the source pixels (a 1:1 view).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		New <span class="pre">lookrange</span> option for <a href="xml.html#view.limitview">view.limitview</a> setting -
+		works the same as <span class="pre">lookat</span>,
+		but additionally limits also the fov/zoom to be within the available full-image-range.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#image.hlookatmin">image.hlookatmin / hlookatmax / vlookatmin / vlookatmax</a> variables
+		for getting the viewing range limits from the current pano image.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#control.zoomtocursor_fovlimit">control.zoomtocursor_fovlimit</a>
+		- A setting for automatically limiting the <a href="xml.html#control.zoomtocursor">zoomtocursor</a> mode on partial panos.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#pressedelement">pressedelement</a> -
+		The element which is currently pressed (like <a href="actions.html#hoveringelement">hoveringelement</a> for currently hovered elements).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		There is a new <a href="actions.html#keyboard.keycode">keyboard</a> Object
+		with all keyboard related information:
+		<a href="actions.html#keyboard.keycode">keyboard.keycode</a>,
+		<a href="actions.html#keyboard.keyname">keyboard.keyname</a>,
+		<a href="actions.html#keyboard.pressed">keyboard.pressed</a> (an Array of all currently pressed keys) and
+		<a href="actions.html#keyboard.alt">keyboard.alt</a>,
+		<a href="actions.html#keyboard.ctrl">keyboard.ctrl</a>,
+		<a href="actions.html#keyboard.shift">keyboard.shift</a>,
+		<a href="actions.html#keyboard.cmd">keyboard.cmd</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support defining <a href="xml.html#action">&lt;action&gt;</a> elements
+		within <a href="xml.html#layer">&lt;layer&gt;</a> or
+		<a href="xml.html#hotspot.xml">&lt;hotspot&gt;</a> elements,
+		but these actions can then only be called from this element and its child elements.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support also using <span class="pre">THEN</span> and <span class="pre">ELSE</span> for the <a href="actions.html#expressions.ternary">Ternary operator</a>.
+		Can be used in cases where the <span class="pre">?</span> and <span class="pre">:</span> characters are problematic.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#isidle">isidle</a> -
+		Check if there are the currently no user-interactions.
+		This state will change on the <a href="xml.html#events.onidle">onidle</a> / <a href="xml.html#events.onidleend">onidleend</a> (new) events.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#events.onviewrender">onviewrender</a> - A new event that is after the onviewchange event
+		and after updating the view calculations, but before the actual rendering.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#security.cors_sameorigin">security.cors_sameorigin</a> -
+		A setting for enabling CORS also on requests on the same origin (can be required when doing a server-based file redirection).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#view.syncto">view.syncto()</a> function for easily synchronizing multiple krpano viewers.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#suppresserrors">suppresserrors()</a> action for
+		calling actions where errors and warnings will be temporary suppressed.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#reloadpano">reloadpano()</a> action for reloading the current pano image.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#swapvars">swapvars()</a> action for swapping the value/content of two variables.
+	</li>
+
+	<li><span class="rn_new">New:</span> 'blocking' <a href="actions.html#lookto">lookto()</a> animations can now be also stopped using
+		<a href="actions.html#stoplookto">stoplookto()</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span> <a href="actions.html#callwith" class="pre selflink2">callwith(null, ...)</a> -
+		<a href="actions.html#callwith">callwith()</a> can now be also called with null to remove the current caller and use the global scope instead.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#copyattributes">copyattributes()</a>,
+		<a href="xml.html#style">style="..."</a>,
+		<a href="xml.html#layer.loadstyle">loadstyle()</a> and
+		<a href="actions.html#assignstyle">assignstyle()</a>
+		can now also copy or transfer 'Object' attributes.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Additional functions for expressions:
+		<ul>
+			<li><a href="actions.html#expr.adjust360" class="selflink2 pre">adjust360(current,target)</a></li>
+			<li><a href="actions.html#expr.startswith" class="selflink2 pre">startswith(string,start)</a> and
+				<a href="actions.html#expr.endswith" class="selflink2 pre">endswith(string,end)</a>
+			</li>
+			<li><a href="actions.html#expr.tohexcolor" class="selflink2 pre">tohexcolor(v, prefix)</a></li>
+			<li><a href="actions.html#expr.colormix" class="selflink2 pre">colormix(color1,color2,blend)</a> and
+				<a href="actions.html#expr.colormix" class="selflink2 pre">colormix(color1,color2,blend,blend2)</a>
+			</li>
+			<li><a href="actions.html#expr.join" class="selflink2 pre">join(separator, ...)</a></li>
+			<li><a href="actions.html#expr.valcount" class="selflink2 pre">valcount(string, ...)</a></li>
+			<li><a href="actions.html#expr.valextract" class="selflink2 pre">valextract(string, index)</a></li>
+			<li><a href="actions.html#expr.valinsert" class="selflink2 pre">valinsert(string, index, newvalue)</a></li>
+			<li><a href="actions.html#expr.escapexml" class="selflink2 pre">escapexml(string)</a></li>
+			<li><a href="actions.html#expr.escapetext" class="selflink2 pre">escapetext(string)</a></li>
+			<li><a href="actions.html#expr.escapeurl" class="selflink2 pre">escapeurl(string)</a></li>
+			<li><a href="actions.html#expr.filterhtml" class="selflink2 pre">filterhtml(string)</a></li>
+			<li><a href="actions.html#expr.filternumeric" class="selflink2 pre">filternumeric(string)</a></li>
+			<li><a href="actions.html#expr.jsget" class="selflink2 pre">jsget(jscode)</a></li>
+			<li><a href="actions.html#expr.stringify" class="selflink2 pre">stringify(obj)</a></li>
+			<li><a href="actions.html#expr.debug" class="selflink2 pre">debug(var)</a></li>
+			<li><a href="actions.html#expr.translate" class="selflink2 pre">translate(var)</a></li>
+		</ul>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#expr.contains" class="selflink2 pre">contains(s, ...)</a> expression function
+		can now check multiple different occurrences at the same time.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		<a href="js_api.html#array">Array Items</a> are derived from the <a href="js_api.html#baseobject">krpano Base</a> element by default now.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The <a href="xml.html#view">&lt;view&gt;</a> element is now also
+		derived from the <a href="js_api.html#baseobject">krpano Base</a>  element and by this
+		allows using functions like <a href="js_api.html#registerattribute">registerattribute()</a> on it.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The <a href="actions.html#loadpano.flags.RESET">RESET</a> flag
+		now additionally also restores some previously missing &lt;view&gt; settings, the &lt;control&gt; settings and most of the &lt;display&gt; settings.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		When using <a href="xml.html#style">styles</a> that add events using <a href="xml.html#addevent">addevent</a>,
+		then ensure an event order, where the events from sub-styles are getting called first.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The <a href="actions.html#includexml">includexml()</a> and
+		<a href="actions.html#includexmlstring">includexmlstring()</a> actions will run
+		<a href="xml.html#action">&lt;action&gt;</a> elements with <a href="xml.html#action.autorun">autorun="onstart"</a>
+		by default now (could be disabled by an additional parameter).
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		'Unnamed' <a href="xml.html#action.autorun">autorun</a> <a href="xml.html#action">&lt;action&gt;</a> elements
+		will be automatically removed after execution now.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The default value for <a href="xml.html#image.prealign">image.prealign</a> is now "0|0|0" instead of null.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The <a href="actions.html#inlinefunctions">inlinefunctions</a>
+		Object has been renamed to <a href="actions.html#functions">functions</a> (the old name is and keeps also supported).
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		Rename <a href="actions.html#screentodepth">screentodepth()</a> to <a href="actions.html#screenraycast">screenraycast()</a> (old name still supported).
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		Rename <a href="actions.html#raycastdepth">raycastdepth()</a> to <a href="actions.html#raycast">raycast()</a> (old name still supported).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Use the current <a href="xml.html#action.scope">scope</a> and
+		<a href="xml.html#localscope.caller">caller</a> in the <a href="actions.html#loadpano">loadpano()/loadscene()/...</a> loaddone callback.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The Boolean conversion is more 'correct' now.
+		An empty String is false now and all non-0 Numbers and Objects with a non-null/non-undefined value will be true now.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Improved String handling in expressions - avoid unintended String to Number conversions.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The KEEPLIMITS flag wasn't working when used without MERGE flag.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		In some cases, layer and hotspot elements may not have been removed from the
+		<a href="xml.html#display.layout.root">display.layout.*</a> arrays.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The xml filter <a href="xml.html#devices">devices="all"</a> wasn't working anymore since version 1.20.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="xml.html#hotspot.index">hotspot.index</a> value could have been wrong in some cases when zorder was used.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Some events were not working after a <a href="actions.html#loadpano.flags.RESET">RESET</a> call.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Improved <a href="actions.html#get">get(...)</a> parsing - in some cases it didn't work.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When a layer or hotspot gets removed during dragging, some mouse- or touch-events could be left assigned.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="actions.html#image.reset">image.reset(copy)</a> wasn't correctly copying some depthmap settings/states.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="xml.html#image.hfov">image.hfov</a> was set to 0 for sphere panos by default, now it is 360.
+		This also caused invisible borderwidth3d polyline hotspots.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Don't trigger update/resize events when the krpano viewer is hidden.
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		for()/loop() actions- Report an error when using an invalid expression.
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		When changing the hotspot.renderer setting, the videplayer DOM element could have been missing (no video).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		In some cases (when leaving the current browser window, e.g. due an openurl call) there could be invalid mouse/touch positions,
+		and when these were used for controlling the pano, invalid view hlookat/vlookat values can happen and
+		this would break the rendering and cause an empty/black screen
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/19767-blackscreen-on-return-from-openurl-on-ondown/&postID=92443#post92445">report</a>).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Ensure correct mouse.button, mouse.leftbutton, mouse.middlebutton, mouse.rightbutton states when Browser window unexpectedly loses the focus.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_javascript" name="krpano122_javascript" class="selflink">Javascript API</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		The Javascript-API and Plugin-API documentations were improved and merged into one single
+		<a href="js_api.html#top">Javascript Interface</a> documentation.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html?js#js-api-examples">Javascript API Examples</a>
+		- several examples for using the Javascript API.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#tween">tween()</a> and <a href="actions.html#stoptween">stoptween()</a> actions have
+		now Object-support for a Javascript-style usage
+		(also for non-krpano objects).
+		Some examples:
+		<ul>
+			<li><span class="pre">krpano.tween(view, {vlookat:90}, 1.5, "power");</span></li>
+			<li><span class="pre">krpano.tween(hs, {scale:2.0, alpha:0.0});</span></li>
+		</ul>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#registerType">krpano.registerType()</a> function for 
+		creating custom layer or hotspot elements
+		(used by the <a href="#krpano122_threejs">ThreeJS</a> plugin to create the 3D-Model hotspots).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#sendRequest">krpano.sendRequest()</a> function for sending HTTP requests.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#mergeCallbacks">krpano.mergeCallbacks()</a> -
+		Merge the callbacks from multiple asynchronous tasks.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#resolveExpression">krpano.resolveExpression()</a> function
+		for resolving krpano <a href="actions.html#expressions">expressions</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#addChangeListener">krpano.addChangeListener()</a> and
+		<a href="js_api.html#removeChangeListener">krpano.removeChangeListener()</a>
+		functions for getting a callback when a variable gets changed
+		(<a href="#krpano122_reactive">Reactive APIs</a>).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#array.addChangeListener">krpanoArray.addChangeListener()</a> and
+		<a href="js_api.html#array.removeChangeListener">krpanoArray.removeChangeListener()</a>
+		functions for getting a callback when a <a href="js_api.html#array">krpano Array</a> gets changed,
+		that means when items were added, removed, renamed or sorted.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#array.forEach">krpanoArray.forEach(callback)</a> -
+		Get a function callback for each krpano Array item.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#registerattribute">object.registerattribute()</a> has
+		now additionally also a 'setter-only' mode.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#delayedcall">krpano.delayedcall()</a> and
+		<a href="actions.html#stopdelayedcall">krpano.stopdelayedcall()</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#callwith">krpano.callwith()</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#copyattributes">krpano.copyattributes()</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#events.addListener">krpano.events.addListener()</a> and
+		<a href="js_api.html#events.removeListener">krpano.events.removeListener()</a>
+		can assign now several events at once to the same callback function.
+		Additionally it is possible to add <span class="pre">once</span> to the list of events to call them only once.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The functions from <a href="actions.html#functions">krpano.functions.*</a>
+		can now also be called from Javascript.
+		Previously, some of the functions that returned a string had special characters added to the return string to avoid an unwanted string-to-number conversion.
+		This has now been removed when calling the functions directly from Javascript.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="js_api.html#events.addListener">krpano.events.addListener()</a> - When the exact same callback function was already added, don't add another one.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_reactive" name="krpano122_reactive" class="selflink">Reactive Programming / Reactive Designing APIs</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		krpano 1.22 introduces a new <a href="#krpano122_reactive">Reactive Programming</a> model:
+		<ul>
+			
+			<li>It allows to automatically propagate variable changes.</li>
+			<li>When a certain variable changes, then other variables or even expressions that are linked to it, will get automatically updated.</li>
+			<li>This can simplify several coding cases. Instead of using events, or manually looking for changes and doing updates, reactive automation can be used.</li>
+			<li>That reactive programming model is deeply integrated into krpano, is very performant, and has several APIs for using it.</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#xmllink" class="pre selflink2">attribute="<span class="codehl">link:</span>variable"</a>
+		<ul>
+			<li>Define in the xml an attribute and link its value to another variable.</li>
+			<li>When the linked variable gets changed, then the value of the attribute
+				gets automatically changed as well.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#xmllink" class="pre selflink2">attribute="<span class="codehl">link:</span>variable1|variable2:expression"</a>
+		<ul>
+			<li>Define in the xml an attribute and link its value to one or more other variables,
+				and let the result be calculated using an expression.
+			</li>
+			<li>When any of the linked variables gets changed, then the expression will be evaluated,
+				and the attribute will get the result.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#xmllink" class="pre selflink2">attribute="<span class="codehl">link:</span>event.EVENTNAME:expression"</a>
+		<ul>
+			<li>Additionally to linking to other variables, it is also possible to link to 
+				one or more <a href="xml.html#events">krpano events</a>.
+			</li>
+			<li>When one of the linked events gets triggered, the expression will be evaluated.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#link" class="pre selflink2"><span class="codehl">link</span>(variable, ...)</a>
+		and <a href="actions.html#unlink" class="pre selflink2"><span class="codehl">unlink</span>(variable)</a>
+		<ul>
+			<li>The same linking that can be defined in the xml, can also be done dynamically by code.
+			</li>
+			<li>There is a String/path-based version mainly for krpano Action code and an Object-based version mainly for Javascript code.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#set" class="pre selflink2">set(object, prob1=<span class="codehl">link</span>(...), prob2=<span class="codehl">link</span>(...), ...);</a>
+		<ul>
+			<li>The dynamic linking can also be done in a <a href="actions.html#set">multiple-set</a> call.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#onchangeattributes" class="pre selflink2">attribute="..."</a> +
+		<a href="xml.html#onchangeattributes" class="pre selflink2">attribute<span class="codehl">.onchange</span>="...code..."</a>
+		<ul>
+			<li>Directly react on dynamic changes of an attribute.</li>
+			<li>First define the attribute in the xml and then the attribute plus ".onchange" to execute custom code when the attribute gets changed.</li>
+			<li>This can be used to validate or modify the new value or do any other action as reaction.</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#onchange" class="pre selflink2"><span class="codehl">onchange</span>(variable, callback)</a>
+		and <a href="actions.html#removeonchange" class="pre selflink2"><span class="codehl">removeonchange</span>(variable)</a>
+		<ul>
+			<li>Same as the ".onchange" in xml, but done dynamically using code.</li>
+			<li>Automatically call code when the content of a variable changes.</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#style" class="pre selflink2">style=<span class="codehl">link:</span>stylename</a>
+		and <a href="actions.html#linkstyle" class="pre selflink2"><span class="codehl">linkstyle</span>(stylename)</a>
+		<ul>
+			<li>Automatically link to all variables defined in the <a href="xml.html#style">&lt;style&gt;</a>.</li>
+			<li>That means when a value inside the <a href="xml.html#style">&lt;style&gt;</a> changes, 
+				then automatically the value at the element changes too.
+			</li>
+			<li>Inside the <a href="xml.html#style">&lt;style&gt;</a> itself is also possible to use
+				<a href="xml.html#style" class="pre selflink2">style="<span class="codehl">link:</span>..."</a>
+				and also the special <a href="xml.html#style" class="pre selflink2">style="<span class="codehl">relink:</span>..."</a>
+				to 'forward' the linking from the style to the element (as if the "link:" was defined directly at the element).
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#updatelink" class="pre selflink2"><span class="codehl">updatelink</span>(variable)</a>
+		<ul>
+			<li>A variable that links to another one is basically still independent and can have its own value, 
+				but only until the content of one of the linked variables changes.
+			</li>
+			<li>With this action it is possible to manually force updating/refreshing the link.
+				That means getting again the value from the linked variable or expression.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#addChangeListener" class="pre selflink2">krpano.<span class="codehl">addChangeListener</span>(...)</a> and
+		<a href="js_api.html#removeChangeListener" class="pre selflink2">krpano.<span class="codehl">removeChangeListener</span>(...)</a>
+		<ul>
+			<li>This is the main <a href="js_api.html#top">Javascript API</a> for using the krpano <a href="#krpano122_reactive"">Reactive Programming</a> model.
+			</li>
+			<li>All other <a href="#krpano122_reactive">Reactive APIs</a> can be used from Javascript as well.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		Textfield <a href="textfield.html#template" class="pre selflink2"><span class="codehl">template</span>="text <span class="codehl">{{</span>variable<span class="codehl">}}</span> text"</a>
+		<ul>
+			<li>Use a <a href="textfield.html#template">template</a> for automatic text generation.</li>
+			<li>The variables in the template will get linked to automatically update the textfield when one of them changes its value.</li>
+			<li>It's also possible to link to multiple variables or events and process an expression on changes.</li>
+			<li>There is special template expression for translating texts:<br>
+				<a href="textfield.html#template" class="pre selflink2">template="... {{<span class="codehl">translate</span>(word)}} ..."</a><br>
+				Such expressions will get automatically linked to the <a href="xml.html#language">language</a> variable.
+			</li>
+		</ul>
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#registerattribute" class="pre selflink2">registerattribute(...)</a>
+		<ul>
+			<li>The <a href="js_api.html#registerattribute">registerattribute()</a> function is aware of variables with links/change-listeners.</li>
+			<li>A variable can be linked before and after a registerattribute() call and the linking will still work.</li>
+		</ul>
+	</li>
+	
+	
+	<li><div class="ico_link"></div> Examples:
+		<ul>
+			<li><a href="examples.html#layers_reactive">Layers: Reactive API Examples</a></li>
+			<li><a href="examples.html#layers_responsive">Layers: Responsive Layout</a></li>
+			<li><a href="examples.html#layers_dragging_and_alignment">Layers: Dragging and Alignment</a></li>
+			<li><a href="examples.html#js-api-examples">Javascript API Examples</a></li>
+		</ul>
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_translationsystem" name="krpano122_translationsystem" class="selflink">Built-in Language / Translation system</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		There is a new built-in system for managing multiple languages.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#languages">&lt;languages&gt;</a> - A pre-defined krpano Array as translation-table.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#language">language</a> - The current language (by default the same as systemlanguage).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#systemlanguage">systemlanguage</a> - The default language of system.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#defaultlanguage">defaultlanguage</a> -
+		The fallback/default language to look for a specific word if that word is not available in the requested language.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#translate">translate(word)</a> expression-function to lookup the given word in the
+		<a href="xml.html#languages">&lt;languages&gt;</a> translation-table and optionally fallback to the
+		<a href="xml.html#defaultlanguage">defaultlanguage</a> when the word is not defined in the current language.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support <a href="actions.html#expr.translate" class="pre selflink2">attribute="<span class="codehl">link:</span>translate(word)"</a>
+		xml attributes to automatically link to the <a href="xml.html#language">language</a> variable to allow
+		automatic updates when the language changes (<a href="#krpano122_reactive">Reactive APIs</a>).
+	</li>
+	
+	<li><div class="ico_link"></div> Example: <a href="examples.html#layers_reactive">Layers: Reactive API Examples</a>
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_tween" name="krpano122_tween" class="selflink">Tween Animations</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		Improved <a href="actions.html#tween">tween()</a> action.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="actions.html#tween">tween()</a> action is internally now fully Object-based.
+		That means it uses Object-references instead of String paths.
+		This is clearer and faster.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		There is a new Object API for changing multiple variables from one object at once:
+		<pre>tween(object, var1=val, var2=val, var3=val)</a></pre>
+		The parameters like time and tweentype are set like variable in this case:
+		<pre>tween(object, var=val, time=0.5, type=smooth, ondone=trace(done))</a></pre>
+		And it is possible to access the Object itself in expressions using the <span class="pre">this</span> keyword:
+		<pre>tween(hotspot[test], ath=(this.ath+360))</a></pre>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		For <a href="#krpano122_javascript">Javascript</a> usage it's now also possible to use Objects.
+		The first argument is the Object that should be changed, and the second argument an Object
+		with properties that should be changed:
+		<pre>krpano.tween(hs, {ath:0, atv:0}, 1.0, "smooth");</pre>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Relative sizes support (percent-sizes and negative width/height values):
+		When tweening a 'size-based' variable from a layer or hotspot (e.g. width, height, or x, y, ox, oy),
+		then automatically convert between the relative and the absolute size depending on the target value.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Multi-value support: Some variables (e.g. like <a href="xml.html#image.prealign">image.prealign</a> or
+		<a href="xml.html#layer.bgborder">layer.bgborder</a>) can contain
+		multiple values separated by a <span class="pre">|</span> or a <span class="pre">,</span> or a space character.
+		The detection and format of such variables is based on the target value.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#stoptween">stoptween()</a> -
+		Also with Object support.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="actions.html#stoptween">stoptween()</a> -
+		Support <span class="pre">*</span> as wildcard to stop all Object assigned tween animations.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		There are new <a href="actions.html#tweentypes">tween-types</a>:
+		<span class="pre">smooth</span>,
+		<span class="pre">smoother</span>,
+		<span class="pre">step</span> and
+		<span class="pre">power</span>.
+		The step and power tween-types have additional arguments.
+		The new power tween-type is very similar to easeoutquad, but with a slightly smoother starting.
+	</li>
+
+	<li><span class="rn_new">New:</span> All <span class="pre">easeinout*</span> <a href="actions.html#tweentypes">tween-types</a>
+		have now an optional argument to control the ratio of the in- to the out-function (0.0 to 1.0, 0.5 by default).
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The <span class="pre">easeoutin*</span> tween-types have been removed, they were basically useless.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The easeinoutexpo function was using a wrong curve.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Tween animations that were started during processing other tweens could have an invalid value for a very short time at the startup.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_devtools" name="krpano122_devtools" class="selflink">Developer APIs / Debug Tools</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#krpano.debugkeeplog">debugkeeplog</a> (enabled by default) -
+		Keep the current krpano log-input history and the current log-position, even when reloading the Browser.
+		The input-history is stored in the Browsers localStorage memory for the current domain/origin.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		Inside the <a href="xml.html#krpano.debugmode">debugmode</a> log-input field, there are new special commands to
+		clear the log and to clear the input-history.
+	</li>
+	
+	<li>
+		<span class="rn_new">New:</span>
+		<a href="actions.html#expr.debug" class="selflink2 pre">debug(var)</a> expression-function for checking values
+		in more complex expression - it logs the value and pass-through it.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		Improved loading error handling/reporting - show additional information when the loading fails (plus extra infos when trying to load local files).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		When there are multiple 'fatal errors', merge the messages into one error-box instead of showing multiple overlapping error-boxes.
+	</li>
+	
+	<li><span class="rn_mod">Change:</span>
+		The <a href="xml.html#krpano.debugkeys">debugkeys</a> were changed to avoid an interference with the WASD-keys
+		('S' &rArr; 'T' for toggling stereo, 'A' &rArr; 'R' for toggling autorotate).
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_layers" name="krpano122_layers" class="selflink">Layers</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		Support CSS filters for layers:
+		<a href="xml.html#layer.colorize">colorize</a>,
+		<a href="xml.html#layer.colormatrix">colormatrix</a>,
+		<a href="xml.html#layer.brightness">brightness</a>,
+		<a href="xml.html#layer.contrast">contrast</a>,
+		<a href="xml.html#layer.saturate">saturate</a>,
+		<a href="xml.html#layer.hue">hue</a>,
+		<a href="xml.html#layer.invert">invert</a>,
+		<a href="xml.html#layer.sepia">sepia</a> and
+		<a href="xml.html#layer.dropshadow">dropshadow</a>.
+		Note - these filters can be helpful for customizing UI elements, e.g. changing the color and/or adding shadows,
+		but also comes with a performance-costs.
+		A special note also the <a href="xml.html#layer.colorize">colorize</a> and
+		<a href="xml.html#layer.colormatrix">colormatrix</a> filters, as they are normally not directly
+		available in CSS.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.cssstyle">cssstyle</a> - Directly set/add CSS styles to the element.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="xml.html#layer.align">align</a> and <a href="xml.html#layer.edge">edge</a> settings
+		can now also use relative points.
+	</li>
+
+	<li><span class="rn_new">New:</span> Built-in <a href="xml.html#layer.onsingleclick">onsingleclick</a> and
+		<a href="xml.html#layer.ondoubleclick">ondoubleclick</a> events.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.oncreate">oncreate</a> and
+		<a href="xml.html#layer.oncreate">ondestroy</a> events.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.onaddchild">onaddchild</a> and
+		<a href="xml.html#layer.onremovechild">onremovechild</a> events -
+		Get callbacks when children layers were added or removed.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.stopeventflow">stopeventflow</a> - A setting for stopping the current event flow
+		(e.g. to stop a click would be processed by a parent or children element).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.getchildzorder">getchildzorder()</a> -
+		Get the smallest or the largest zorder value from the children elements.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.flowchildrenexpand">flowchildrenexpand</a> -
+		Expand all flowing children elements to the parent size (in the non-flowing direction).
+		E.g. to give all vertical flowing elements the same width.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The <a href="xml.html#layer.flowoverflow">flowoverflow</a> starts the next row now when the current row is at least 1px larger then the available space.
+		Previously it also overflowed when the needed and available space had the same size.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		Rename layer._assignEvents() to <a href="js_api.html#plugin.assignEvents">layer.assignEvents()</a> (old name still supported).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The stagex/stagey coordinates were wrong in some scale/stagescale combinations.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Percent sizes inside layers with scalechildren=false were wrong.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When a layer has a predefined width/height size (using width, height or crop),
+		directly use that size when doing automatic 'flow' layouts instead of waiting until the layer is fully loaded.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Store and reuse the flowed x/y position, to avoid getting the wrong position in cases when no full reflow is done.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_textfield" name="krpano122_textfield" class="selflink">Textfields and HTML Layers</a>
+	<a href="textfield.html#top" class="selflink2 hcomment"> - layer/hotspot.type="text"</a>
+	<a href="xml.html#layer.type.html" class="selflink2 hcomment">/ layer/hotspot.type="html"</a>
+</h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		Use a <a href="textfield.html#template">template</a> for automatic text generation.
+		When variables that are used/linked in the template will change, then the text will be automatically regenerated.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="textfield.html#trimwhitespace">trimwhitespace</a> -
+		Trim leading and trailing whitespace from all lines.
+		This could be helpful on monospace texts to skip the xml indentations.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Improved textfield <a href="textfield.html#text" class="pre selflink2">[a href="event:..."]</a> touch handling -
+		trigger the action after releasing the touch and only when not moved too far instead of triggering the action directly on the touch-down.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support also the syntax <a href="textfield.html#text" class="pre selflink2">[a href="krpano:..."]</a>
+		to call krpano action code.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support <a href="textfield.html#text" class="pre selflink2">[a href="js:.."]</a> in textfield links
+		for directly calling Javascript code (within the krpano context).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support the <a href="textfield.html#text" class="pre selflink2">[a href="event/krpano/js:..."]</a> links also in
+		<a href="xml.html#layer.type.html">HTML layers</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.htmllinkcolor">htmllinkcolor</a> - Set the default link color for textfields and <a href="xml.html#layer.type.html">HTML layers</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#layer.css">css</a> -
+		Directly set CSS styles for <a href="xml.html#layer.type.html">HTML layers</a>.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Keep the cursor position when changing/updating the textfield content during editing.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The Chrome Browser automatically modifies/escapes the content in links after the ? character,
+		therefore automatically unescape it when using the special krpano links.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Use '#actionlink' instead of 'javascript:void(0)' in href action links
+		(looks better in the Browsers status-bar when hovering a link).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Wrong textfield <a href="textfield.html#textalign">textalign</a> position when combining parent-scaling and stagescale.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_scrollarea" name="krpano122_scrollarea" class="selflink">Scrollarea Layer</a> <a href="plugins/scrollarea.html#top" class="selflink2 hcomment"> - type="scrollarea"</a></h2>
+<ul>
+	<li><span class="rn_fix">Fix:</span>
+		Support parent-scaling and stagescale correctly.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When onhover_autoscrolling is enabled, dragging will be automatically disabled.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The centering wasn't working correctly on size changes.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		scrolltocenter() didn't work with scrolltype smooth and step.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_krpanolayers" name="krpano122_krpanolayers" class="selflink">sub-krpano Layers</a> <a href="xml.html#layer.type.krpano" class="selflink2 hcomment"> - layer.type="krpano"</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		Additionally settings for <a href="xml.html#layer.krpanoembedsettings">krpanoembedsettings</a>
+		to customize the krpano layer behavior:
+		<a href="xml.html#layer.krpanoembedsettings">contextmenu</a>,
+		<a href="xml.html#layer.krpanoembedsettings">fullscreen</a>,
+		<a href="xml.html#layer.krpanoembedsettings">stagescale</a> and
+		<a href="xml.html#layer.krpanoembedsettings">asyncframeloop</a>.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+	The <a href="xml.html#security.cors">security.cors</a> setting will be automatically forwarded to the <a href="xml.html#layer.type.krpano">type="krpano"</a> layers.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_hotspots" name="krpano122_hotspots" class="selflink">Hotspots</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#hotspot.hittest">hittest</a> - Allow using hotspots for raycasting / hit-testing / collision-check (optionally).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The hit object returned by <a href="actions.html#raycast">raycast()</a> actions,
+		contains now also a new 'hs' property to check if a hotspot was hit.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The hotspot itself also contains a <a href="xml.html#hotspot.hit">hit</a> object
+		with information about the last hittest or raycast
+		(only when <a href="xml.html#hotspot.hittest">hittest</a> is enabled).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The <a href="xml.html#hotspot.getnormalvec">getnormalvec()</a> function for getting the current normal vector
+		of a 3D-distorted hotspots, supports now also polygonal hotspots.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#hotspot.isblending">isblending</a> - Check if the hotspot is currently in the keep=false blending (and getting removed) phase.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Improved <a href="xml.html#hotspot.renderer">SVG-rendered</a> polygonal hotspots:
+		support viewing offsets, support 3D-polygons, improved prealign/torigin support.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Automatically renderer 2D/spherical-polygonal line-hotspots as 3D-polygon line-hotspots to allow them covering an larger area
+		and  not be limited to a 180 degree coverage anymore.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		WebGL textfield hotspots - Avoid overlapping rounded edges when using
+		too large <a href="xml.html#layer.bgroundedge">bgroundedge</a> values.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Avoid flickering when dynamically changing the url.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_contextmenu" name="krpano122_contextmenu" class="selflink">Contextmenu</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#contextmenu.customcssclasses">customcssclasses</a> -
+		Use CSS classes for the contextmenu styling (<a href="examples.html#custom-contextmenu">example</a>).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support <span class="pre">[a href="event/krpano/js:..."]</span> links in the contextmenu item <a href="xml.html#contextmenu.item.caption">caption</a>.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#contextmenu">contextmenu.xml</a> - The control-modes can be now
+		be changed directly.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_panos" name="krpano122_panos" class="selflink">Panoramic Images</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#image.wraparound">image.wraparound</a> -
+		Support <a href="xml.html#image.flat">flat</a> multires images that 'wrap around' horizontally.
+		The image will be automatically repeated and when panning horizontally around,
+		the <a href="xml.html#view.hlookat">view.hlookat</a> position and the hotspots will be automatically adjusted
+		(<a href="examples.html#maps2">example</a>).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#image.objectsize">image.objectsize</a> -
+		Set the size of the internal 3D-Model of the pano-image.
+		This could be used for customizing the <a href="actions.html#set3dtransition">3D transitions</a>
+		or for 3D-enviroements.
+		With a value of 0 or an invalid Number, the 3D-Model will be rendered infinity far away.
+		This can be used for background panos in 3D-scenes that shouldn't move with the view.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Use Mipmapping also in the <a href="xml.html#image.cubemapmode">cubemap</a> rendering mode.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The default <a href="xml.html#image.cubemapmode">cubemap</a> resolution has been increased from 2048 to 4096.
+		If the hardware doesn't support the size, it will be automatically limited to a lower value.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The preview-pano rendering of multi-res <a href="xml.html#image.cylinder">Cylinder</a> panos was wrong.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Stereo <a href="xml.html#image.fisheye">Fisheye</a> images/videos were not working.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_rendering" name="krpano122_rendering" class="selflink">Rendering / Loading / Display</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#krpano.webGL.addListener">krpano.webGL.addListener()</a> / <a href="js_api.html#krpano.webGL.removeListener">removeListener()</a>
+		- New APIs to add custom WebGL 3D rendering and custom 3D-hittesting (used by the <a href="#krpano122_threejs">ThreeJS</a> plugin).
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#krpano.webGL.redirectBackbuffer">krpano.webGL.redirectBackbuffer()</a>
+		- A new API to ensure rendering into a given framebuffer. Can be used to integrate third-party WebGL software
+		and ensure rendering to the correct framebuffers.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="js_api.html#krpano.webGL.resetState">krpano.webGL.resetState()</a>
+		- Restores several WebGL states to ones that krpano assumes and needs.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#hotspot.alphahittest">hotspot.alphahittest</a>
+		- Use the actual alpha value of the hotspot image for hit-testing.
+		This means, allow clicking through transparent areas.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#display.hotspotvrzoom">display.hotspotvrzoom</a> - 
+		Customize the appearance (scaling) of non-zooming and non-distorted hotspots in VR mode.
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="xml.html#hotspot.premultipliedalpha">hotspot.premultiplied</a>
+		- Support hotspot images with a <a href="xml.html#hotspot.premultipliedalpha">pre-multiplied alpha channel</a>.
+	</li>
+	
+	<li><span class="rn_mod">Change:</span>
+		The hotspot.premultiplyalpha setting (not to confuse with hotspot.premultiplied) has been removed.
+		This was only used to apply the WebGL UNPACK_PREMULTIPLY_ALPHA setting, 
+		but this was and is not necessary for any case in the krpano rendering system.
+	</li>
+	
+	<li><span class="rn_mod">Change:</span>
+		The way how the <a href="xml.html#view.distortion">distorted view</a> (fisheye/pannini) rendering works
+		when using viewing offsets (that means when not viewing from the pano center) has been slightly changed.
+		Previously each pano-type (e.g. cube or sphere) has a slightly different implementation to optimize the actual impression,
+		but that caused problems with 'mixed content', e.g. when hotspots or 3D-models should be rendered the same time.
+		Now the same projection/distortion/rendering methods are used for all cases.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The way how the <a href="xml.html#view.distortion">distorted view</a> (fisheye/pannini) rendering works
+		when using viewing offsets (that means when not viewing from the pano center) has been slightly changed.
+		Previously each pano-type (e.g. cube or sphere) has a slightly different implementation to optimize the actual impression,
+		but that caused problems with 'mixed content', e.g. when hotspots or 3D-models should be rendered the same time.
+		Now the same projection/distortion/rendering methods are used for all cases.
+	</li>
+	
+	<li><span class="rn_mod">Change:</span>
+		The default value for <a href="xml.html#image.cubemapsize">image.cubemapsize</a> has been increased
+		from 2048 to 4096 (but not for iOS).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="actions.html#set3dtransition">set3dtransition()</a> -
+		Avoid that the 3D transition would move outside the cube/sphere.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Cubical pano images weren't rendered at infinity distance when using <a href="xml.html#depthmap.background">depthmap.background="pano"</a>.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="xml.html#view.maxpixelzoom">view.maxpixelzoom</a> behavior was incorrect on low-resolution images in
+		combination high-resolutions screens and wide side-aspects.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When blending from one pano with transparent background (e.g. a partial-pano or a 3D-model) to another one,
+		there could be a short (1 frame) flicker (seeing the background color where it should be transparent).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When using a 3D-model with multires cube-images where the smallest multires-level is larger than
+		<a href="xml.html#image.cubemapsize">image.cubemapsize</a> plus some tolerance (device depended),
+		then the 3D-model wasn't displayed
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/19779-black-screen-with-3dmodel-depthmap-on-mobile/&postID=92410#wcf23">report</a>).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Several <a href="xml.html#image.depthmap">depthmap</a> rendering problems were fixed (caused by various combinations of modes and settings).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Do not unnecessarily redraw/rebuild the WebGL-hotspot-textfield image when only the hotspot scale changes
+		(can be a big performance improvement when animating the hotspot scale).
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The preview image from partial pano wasn't updated when changing the image hfov/vfov/voffset values.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		WebGL <a href="xml.html#hotspot.polyline">polyline</a> hotspots that cover a large area were sometimes displayed wrong.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Catch and report WebGL cross-origin texture errors.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The <a href="xml.html#url-notes">url-placeholders</a> in <a href="xml.html#depthmap.url">depthmap.url</a> were not parsed in all cases.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Size changes of the krpano viewer element were not always correctly detected when <a href="xml.html#display.safearea">safe-area</a> was used.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		The polygonal hotspot <a href="xml.html#hotspot.point.ath">&lt;point&gt;</a> Array
+		and the <a href="xml.html#hotspot.points">points/points3d</a> String are better synchronized now.
+		Changing one will automatically update the other one on the next get/read request.
+		Additionally also ensure rendering updates in any editing/change-case.
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		The alpha-blending of WebGL hotspots worked wrong on iOS, if a video was loaded as hotspots before
+		(<a href="https://krpano.com/forum/wbb/index.php?thread/20111-in-ios-videoplayer-causes-dark-edge-in-png-transparency/&postID=94123#post94123">report</a>).
+	</li>
+	
+	<li><span class="rn_fix">Fix:</span>
+		The position of non-zooming and non-distorted hotspots in VR mode was wrong.
+		That non-scaling behavior itself was fixed and improved and is now optional
+		(to be enabled by <a href="xml.html#display.hotspotvrzoom">display.hotspotvrzoom</a>).
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_tools" name="krpano122_tools" class="selflink">krpano Tools</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		Support using <a href="tools/krpanotools.html#encrypt.key">Custom Encryption</a> keys.
+		<ul>
+			<li>This allows sharing of encryption-keys and private-encrypted-files without
+				the need to share the license or any license-information.
+			</li>
+
+			<li>E.g. a plugin developer can offer an encrypted file together with the key,
+				but the key will be stored hidden and protected inside the customers krpano viewer.
+			</li>
+
+			<li>This avoids that some unauthorized could copy and use the encrypted file.
+			</li>
+		</ul>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		krpano Tools app - the 'Protect Tool' settings (including custom keys) can be automatically applied when creating new tours.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="tools/config.html#htmlviewerpath">htmlviewerpath</a> - a new <a href="tools/config.html#top">config</a> setting
+		to set a custom path and filename for the krpano viewer output file.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="tools/config.html#xmltemplate">xmltemplate</a> - new xml placeholders:
+		<span class="pre">[TYPE]</span>, <span class="pre">[WIDTH]</span>, <span class="pre">[HEIGHT]</span>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="tools/config.html#top">comparepanos.config</a> - a new <a href="tools/krpanotools.html#makepano">makepano</a> template
+		(<a href="tools/config.html#top">config</a> file) for automatically generating pano/image-comparisons.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="tools/testingserver.html#top">krpano Testing Server</a> - add the mime-type for WASM files (.wasm)
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		krpano Tools app - a slightly improved and fixed VTour Hotspot Editor.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_webvr" name="krpano122_webvr" class="selflink">WebVR Support</a> (<a href="plugins/webvr.html#top">webvr.js</a> &amp; <a href="plugins/xml_extensions.html#webvr">webvr.xml</a>)</h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		Support for the Apple Vision Pro:
+		<ul>
+			<li>Detect is as  iPad/Desktop instead as iPhone (to avoid applying iPhone-specific workarounds).</li>
+			<li><a href="actions.html#device.applevision">device.applevision</a> for checking / detecting.</li>
+			<li><a href="actions.html#device.mobilevr">device.mobilevr</a> is true for Apple Vision Safari when the WebXR API is available.</li>
+			<li><a href="plugins/xml_extensions.html#webvr">webvr.xml</a> -
+				When the WebXR API is not enabled in the Apple Vision Pro, show an info page for
+				how to enable it when trying to enter the VR mode.
+			</li>
+			<li>Support WebXR mono-rendering (used by the Apple Vision Simulator).</li>
+		</ul>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#webvr">webvr.xml</a> - Show a link to send the current site to your Meta Quest VR headset.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support WebXR browsers that run 'window frame loops' and 'WebXR frame loops' at the same time.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		Save and restore the <a href="xml.html#view.ox">view.ox/oy/oz</a> values when entering and exiting VR mode.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		The default <a href="plugins/webvr.html#mobilevr_database_url">database</a> url for unknown mobile devices had been changed.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="plugins/xml_extensions.html#webvr">webvr.xml</a> -
+		In the 'vr_auto_click' action use <a href="xml.html#plugin.triggerevent">triggerevent()</a> to call also added events.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_threejs" name="krpano122_threejs" class="selflink">ThreeJS Plugin</a> (<a href="plugins/threejs.html#top">threejs_krpanoplugin.js</a>)</h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		A new <a href="plugins/threejs.html#top">plugin</a> for using the
+		<a href="https://threejs.org/" target="_blank">ThreeJS</a> 3D-graphics library inside krpano.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		With this plugin it is possible to use <a href="plugins/threejs.html#3dmodelhotspot">3D Models</a> (glb, gltf, obj+mtl files) as krpano Hotspots.
+		These hotspots can interact and intersect with the krpano content and automatically support all krpano hotspot controls and events.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Additionally this plugin supports many helper functions for using 3D-content:
+		<ul>
+			<li>Special <a href="plugins/threejs.html#lighthotspot">Light Hotspots</a> for creating light and shadow effects.</li>
+			<li>It provides optionally using <a href="plugins/threejs.html#light.colortemperature">color temperatures</a> for setting the lights colors.</li>
+			<li>A <a href="plugins/threejs.html#shadowfloor">Shadow Floor</a> plane to see shadows also on the pano-background.</li>
+			<li>Automatic <a href="plugins/threejs.html#envmapurl">Environment Mapping</a> for lighting and reflections using the preview pano.</li>
+			<li>Easy usage and controlling of <a href="plugins/threejs.html#gltfanimations">GLTF Animations</a>.</li>
+			<li><a href="plugins/threejs.html#hotspot.convertmaterials">Material conversions</a> for GLTF models when the stored ones are not suitable.</li>
+			<li>Getting the untransformed <a href="plugins/threejs.html#hotspot.bboxx">Bounding Box</a> informations.</li>
+		</ul>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		The plugin has the ThreeJS library and some of its addons modules directly <a href="plugins/threejs.html#useembeddedthreejs">integrated and embedded</a>.
+		This integration allows much faster loading and provides better browser compatibility.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Beside the functions provided by this plugin, it is also possible to access
+		the ThreeJS library directly via Javascript and perform custom tasks with it.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		For even more customization and to help understanding how the integration works,
+		there is an <a href="plugins/threejs.html#opensource">Open Source</a> version of the plugin available.
+	</li>
+
+	<li><div class="ico_link"></div> Examples:
+		<ul>
+			<li><a href="examples.html#threejs_dancingcat">ThreeJS: Dancing Cat (Animations)</a></li>
+			<li><a href="examples.html#threejs_envmap">ThreeJS: Environment Maps</a></li>
+			<li><a href="examples.html#threejs_thirdpersoncontrols">ThreeJS: Third Person Controls (Animations)</a></li>
+			<li><a href="examples.html#threejs_transformcontrols">ThreeJS: Transform Controls Module</a></li>
+			<li><a href="examples.html#threejs_tuscany">ThreeJS: Tuscany (Renderer Comparison)</a></li>
+			<li><a href="examples.html#threejs_opensource">ThreeJS: Open Source Plugin</a></li>
+		</ul>
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_krpanomaps" name="krpano122_krpanomaps" class="selflink">krpano Maps Plugin</a> (<a href="plugins/krpanomaps.html#top">krpanomaps.xml</a>)</h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		A krpano-based Maps plugin that can use any map tiles.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		It uses the 'Open Street Map' images by default.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		It is compatible to the <a href="plugins/googlemaps.html#top">Googlemaps</a> and
+		<a href="plugins/bingmaps.html#top">Bingmaps</a> plugins and can be used a direct replacement.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Additionally to the <a hre="plugins/krpanomaps.html#oldactions">compatibility</a> plugin actions,
+		the krpan Maps Plugin also offers some newer <a href="plugins/krpanomaps.html#actions">plugin actions</a>
+		for more control and customizing.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		As krpano-based, open-source xml-only plugin, it allows way more customizing and is more flexible,
+		e.g. use any kind of krpano hotspots or krpano layers on the map
+		(<a href="examples.html#krpanomaps">example</a>).
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_combobox" name="krpano122_combobox" class="selflink">Combobox Plugin</a> (<a href="plugins/combobox.html#top">combobox.xml</a>)</h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		The plugin was fully ported to a Javascript implementation.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Combobox elements can now also be defined directly using <a href="plugins/combobox.html#syntax">&lt;layer&gt;</a> elements
+		and by using: <a href="plugins/combobox.html#syntax">style="combobox"</a>.
+		This makes it easier to define them as sub-layer/child elements.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Support hiding the marker by setting a zero width.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		When the combobox is a flowing element, disable the flow when opening the combobox.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		Quotes inside callback actions don't matter anymore.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_plugins" name="krpano122_plugins" class="selflink">More Plugins and XML Extensions Changes</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#stateurls">stateurls.xml</a> -
+		Extend &lt;layer&gt; or &lt;hotspot&gt; elements with 'overurl' and 'downurl' settings
+		for automatically changing the url image.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#minimap_zoomrect">minimap_zoomrect.xml</a> -
+		When dragging the minimap-rectangle, the pano-view will follow slightly delayed with a smooth animation.
+		Additionally there are more customization options, like showing the zoom-percentage
+		(<a href="examples.html#minimap_zoomrect">example</a>).
+	</li>
+	
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#wakelock">wakelock.xml</a> -
+		Use the Browsers Wakelock API to prevent the screen from turning off, dimming or locking.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/xml_extensions.html#depthmap_measure3d">depthmap_measure3d.xml</a> -
+		Allow to use also hotspots with hittest=true as raycast target.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/radar.html#top">radar.js</a> -
+		new <a href="plugins/radar.html#customhlookat">customhlookat, customhfov, oncustomchange</a> settings
+		for a custom, pano-unrelated, radar-cone control.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/postprocessing.html#blur">pp_blur.js</a> -
+		New <a href="plugins/postprocessing.html#pp_blur.mask">mask, maskx, masky, maskw, maskh</a>
+		settings for blurring only a specific rectangular area.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="plugins/googlemaps.html#top">googlemaps.js</a> - new <a href="plugins/googlemaps.html#apiquery">apiquery</a> setting
+		for adding custom Strings to the Google Maps API script loading URL.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		<a href="plugins/bingmaps.html#top">bingmaps.js</a> - The maptype control design has been slightly changed.
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		<a href="plugins/googlemaps.html#top">googlemaps.js</a> - use the dropdown-maptype control by default,
+		for using the previous 'horizontal maptype bar', the 'maptype_hbar' <a href="plugins/googlemaps.html#controls">controls</a> setting can be used.
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="plugins/googlemaps.html#top">googlemaps.js</a> - hide the blue focus border.
+	</li>
+
+	<li><span class="rn_ifx">Fix:</span>
+		<a href="plugins/postprocessing.html#blur">pp_blur.js</a> -
+		The <a href="plugins/postprocessing.html#pp_blur.linearrgb">linearrgb</a> setting wasn't working.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_vtourskin" name="krpano122_vtourskin" class="selflink">vtourskin.xml</a></h2>
+<ul>
+
+	<li><span class="rn_new">New:</span>
+		<span class="pre">skin_loadtour(xmlpath, startscene)</span> action for directly
+		loading an other tour without leaving or reloading the viewer.
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		Use OpenStreetMap (via <a href="#krpano122_krpanomaps">krpanomaps.xml</a>) as map by default.
+	</li>
+</ul>
+<br>
+
+
+<h2><a href="#krpano122_examples" name="krpano122_examples" class="selflink">Examples</a></h2>
+<ul>
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#compare-panos-2">Compare Panos 2 (Flat Panos) - The Pillars of Creation</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#custom-contextmenu">Custom Contextmenu</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#hotspot-canvas">Pano Canvas</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#js-api-examples">Javascript API Examples</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#js-add-remove-panos">Javascript: Add and Remove Viewers</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_reactive">Layers: Reactive API Examples</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_responsive">Layers: Responsive Layout</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_flowchildren">Layers: Flowchildren / Automatic Layouts</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_css_styling">Layers: Styling using CSS Classes and CSS Variables</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_draggable_layers">Layers: Draggable Layers</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_dragging_and_alignment">Layers: Dragging and Alignment</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_textfield_editable">Layers: Editable Textfields</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_three_column_layout">Layers: Three Column Layout</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_grid_layout">Layers: Grid-Layout</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_scalemode">Layers: Scalemode</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_scrollarea">Layers: Scrollarea</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layers_scrollarea_infobox">Layers: Scrollarea-Infobox</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#layer_popups">Layers: Popups Example</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#krpanomaps">Maps: krpano Maps Plugin</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#maps-comparison">Maps: Google Maps / krpano Maps / Bing Maps - Plugin Comparison</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#minimap_zoomrect">Minimap-Zoom-Rectangle</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html?#pp-blur">Postprocessing: Blur Comparison</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_dancingcat">ThreeJS: Dancing Cat (Animations)</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_envmap">ThreeJS: Environment Maps</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_thirdpersoncontrols">ThreeJS: Third Person Controls (Animations)</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_transformcontrols">ThreeJS: Transform Controls Module</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_tuscany">ThreeJS: Tuscany (Renderer Comparison)</a>
+	</li>
+
+	<li><span class="rn_new">New:</span>
+		<a href="examples.html#threejs_opensource">ThreeJS: Open Source Plugin</a>
+	</li>
+
+	<li><span class="rn_mod">Change:</span>
+		<a href="examples.html#demotour-apartment">Demotour Apartment</a>
+		<ul>
+			<li>Show text hotspots and use them in VR for a better navigation.</li>
+		</ul>
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="examples.html#chromakey">Chroma-Key Video as Layer</a>
+		<ul>
+			<li>The layer-fit/fill-resizing didn't work correctly for all cases.</li>
+		</ul>
+	</li>
+
+	<li><span class="rn_fix">Fix:</span>
+		<a href="examples.html#webvr">WebVR Demo</a>
+		<ul>
+			<li>The 'home/navigation' buttons/hotspots were not clickable by mouse/touch because they
+				were blocked by their background-hotspot, which was wrongly rendered as CSS3D element above them.
+			</li>
+		</ul>
+	</li>
+
+</ul>
+<br>
+
+<br>
+
+<h2>Previous Versions:</h2>
+<ul>
+	<li><a href="https://krpano.com/docu/releasenotes/?version=121">krpano 1.21</a></li>
+	<li><a href="https://krpano.com/docu/releasenotes/?version=12011">krpano 1.20</a></li>
+</ul>
+<br>
+
+<br>
+
+
+
+				</div>
+			</div>
+		</div>
+		<div id="krpano_footerwrapper">
+			<div id="krpano_footer">
+				<table border="0" cellpadding="0" cellspacing="0" width="100%"><tbody><tr><td align="right">Copyright &copy; 2025 krpano.com</td></tr></tbody></table>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

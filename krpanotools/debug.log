@@ -1,0 +1,55 @@
+[0514/184130.268:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0515/164843.024:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0519/155425.213:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0626/135521.182:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0708/174054.686:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0714/132849.413:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0724/130221.756:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0804/182212.119:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0804/192701.113:ERROR:filesystem_win.cc(129)] GetFileAttributes C:\Users\MATA TECH\AppData\Local\krpano122\User Data\Crashpad\attachments\f7f94095-762f-4599-8224-06c9de56002a: The system cannot find the path specified. (0x3)
+[0804/192701.123:ERROR:http_transport_win.cc(178)] WinHttpCrackUrl: The operation completed successfully. (0x0)
+[0827/160410.937:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0829/144636.339:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0829/155653.775:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0901/161536.057:FATAL:scoped_handle_verifier.cc(108)] Check failed: false. 
+Backtrace:
+	IsSandboxedProcess [0x000000014005BBC2+658]
+	Ordinal0 [0x000000014002C3F2+181234]
+	Ordinal0 [0x0000000140030207+197127]
+	Ordinal0 [0x0000000140030E20+200224]
+	GetHandleVerifier [0x000000014006B7CE+718]
+	IsSandboxedProcess [0x000000000939C0E0+782032]
+	v8::CpuProfileNode::GetDeoptInfos [0x00000000079C5073+753203]
+	v8::CpuProfileNode::GetDeoptInfos [0x00000000079C6D6E+760622]
+	v8::CpuProfileNode::GetDeoptInfos [0x00000000079DA475+840245]
+	v8::CpuProfileNode::GetDeoptInfos [0x00000000079BF5BD+729981]
+	v8::CpuProfileNode::GetDeoptInfos [0x00000000079C6F7B+761147]
+	IsSandboxedProcess [0x00000000094A7E7B+1879147]
+	IsSandboxedProcess [0x000000000949C52A+1831706]
+	IsSandboxedProcess [0x000000000949CDE8+1833944]
+	IsSandboxedProcess [0x00000000093536DD+484557]
+	IsSandboxedProcess [0x0000000009D33FA2+10841490]
+	IsSandboxedProcess [0x0000000009D33C86+10840694]
+	IsSandboxedProcess [0x0000000009384EEA+687322]
+	IsSandboxedProcess [0x000000000938463A+685098]
+	IsSandboxedProcess [0x0000000009D346B4+10843300]
+	IsSandboxedProcess [0x000000000933C006+388598]
+	RelaunchChromeBrowserWithNewCommandLineIfNeeded [0x0000000009DB17A7+10983]
+	v8::internal::compiler::PhiRepresentationOf [0x00000000074B42B7+1437159]
+	v8::internal::compiler::PhiRepresentationOf [0x00000000074B5FF1+1444641]
+	v8::internal::compiler::PhiRepresentationOf [0x00000000074B16C0+1425904]
+	v8::internal::TorqueGeneratedExportedMacrosAssembler::StoreSortStateTempArray [0x00000000092A9CD8+7669016]
+	v8::internal::TorqueGeneratedExportedMacrosAssembler::StoreSortStateTempArray [0x00000000092AA9EF+7672367]
+	v8::internal::TorqueGeneratedExportedMacrosAssembler::StoreSortStateTempArray [0x00000000092AA66A+7671466]
+	v8::internal::TorqueGeneratedExportedMacrosAssembler::StoreSortStateTempArray [0x00000000092A946D+7666861]
+	v8::internal::TorqueGeneratedExportedMacrosAssembler::StoreSortStateTempArray [0x00000000092A985C+7667868]
+	ChromeMain [0x0000000006571210+368]
+	Ordinal0 [0x00000001400026DC+9948]
+	Ordinal0 [0x0000000140001992+6546]
+	GetHandleVerifier [0x0000000140134982+824450]
+	BaseThreadInitThunk [0x00007FF8AA9AE8D7+23]
+	RtlUserThreadStart [0x00007FF8AC1DC34C+44]
+
+[0901/163851.594:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0901/172909.226:ERROR:directory_reader_win.cc(43)] FindFirstFile: The system cannot find the path specified. (0x3)
+[0903/160127.605:ERROR:registration_protocol_win.cc(102)] CreateFile: The system cannot find the file specified. (0x2)

@@ -1,0 +1,77 @@
+<krpano>
+	
+	<include url="%VIEWER%/plugins/webvr.xml" />
+	<include url="%VIEWER%/plugins/depthmap_navigation.xml" />
+	<include url="%VIEWER%/plugins/iphone_fullscreen_swipe.xml" devices="iphone" />
+	
+	<!-- adjust the webvr buttons style (and use that style also in the intro.xml) -->
+	<style name="webvr_button_style" bgroundedge="5" bgcolor="0x2D3E50" bgalpha="0.8" bgborder="1 0xFFFFFF 0.5" bgshadow="0 4 10 0x000000 0.3" bgblur="5" />
+	
+	<include url="intro.xml" />
+	<include url="mouse_3d_cursor.xml" devices="desktop" />
+	
+	
+	<depthmap_navigation collision="true" groundcollision="true" usevrfloorlevel="true" touchmode="move" />
+
+	<view fovmin="20" fovmax="150" />
+	<display depthrange="5,100000" />
+
+	<image>
+		<depthmap url="tuscany.obj" backgroundurl="sky.jpg" subdiv="0" axis="-y+x+z" scale="1.0" origin="-214,10863,14603" hittest="true" />
+	</image>
+	
+	
+	<!-- UI -->
+	<style name="button" type="text" css="text-align:center;" padding="4 8" bgborder="0 0xFFFFFF 1" bgroundedge="1" bgshadow="0 1 4 0x000000 1.0" 
+		onover="if(!pressed,set(bgcolor, 0xEEEEEE));" onout="if(!pressed,set(bgcolor, 0xFFFFFF));"
+		ondown="set(bgcolor, 0xDDDDDD);" onup="set(bgcolor, (hovering ? 0xEEEEEE : 0xFFFFFF));" 
+		/>
+	
+	<layer type="container" flowchildren="v" childflowspacing="10" align="bottom" y="20" bgcapture="true" handcursor="false" keep="true">
+		<layer name="dollhouse" style="button" text="Dollhouse"  width="80" onclick="dollhouse_view();" />
+		<layer name="resetview" style="button" text="Reset View" width="80" onclick="resetview();" />
+	</layer>
+
+	<layer name="mouse_3d_cursor" keep="true" type="text" text="[span style='font-size:12px']3D[/span][br]Cursor" css="font-size:9px;" textalign="center" align="leftbottom" x="21" width="34" y="90" bgroundedge="5" bgborder="1 0x000000 0.5" bgshadow="0 0 1 0x000000 0.5" onloaded="toggle_3d_cursor();" onclick="toggle_3d_cursor()" devices="desktop" />
+	<layer name="webvr_enterbutton" keep="true" bgshadow="0" bgborder="0" url="../depthmap-helper-tool/icon_vr.png" scale="0.5" alpha="1.0" align="leftbottom" x="18" y="18" />
+	<layer name="toggle_anaglyph_mode" keep="true" url="../depthmap-helper-tool/icon_anaglyph.png" scale="0.5" align="leftbottom" x="18" y="53" onclick="switch(display.anaglyph);" />
+	
+	<action name="toggle_3d_cursor">
+		if (have_mouse_3d_cursor,
+			remove_mouse_3d_cursor();
+			layer[mouse_3d_cursor].bgcolor = 0xFFFFFF;
+		  ,
+			add_mouse_3d_cursor();
+			layer[mouse_3d_cursor].bgcolor = 0x60FF90;
+		);
+	</action>
+	
+	<events name="toggle_3d_cursor" keep="true" webvr_onentervr="remove_mouse_3d_cursor(); layer[mouse_3d_cursor].bgcolor = 0xFFFFFF;" />
+	
+	<action name="resetview">
+		set(control.invert,false);
+		tween(view.oz,0);
+		view.limitview="auto";
+		oninterrupt( stoplookto(); stoptween(view.tx|view.ty|view.tz); );
+		lookto(0,0,90,tween("default",2.0),true,true);
+		tween(view.tx|view.ty|view.tz, 0|0|0, 2.0, default, WAIT);
+	</action>
+	
+	<action name="dollhouse_view">
+		if(view.oz GT 0,
+			lookto(0,0,90,default,true,true);
+			view.limitview="auto";
+			tween(view.oz, 0.0);
+			set(control.invert,false);
+		,
+			lookto(270,50,90,default,true,true);
+			tween(view.oz, 3000.0);
+			set(control.invert,true);
+			view.limitview="lookat";
+			view.vlookatmin=0;
+			view.vlookatmax=90;
+			tween(view.tx|view.ty|view.tz, 50|15|1600);
+		);
+	</action>
+
+</krpano>
